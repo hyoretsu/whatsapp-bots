@@ -1,6 +1,6 @@
 FROM oven/bun:1.1.29 AS builder
 WORKDIR /app
-COPY package.json bun.lockb* tsconfig.json bunfig.toml ./
+COPY package.json bun.lock* tsconfig.json bunfig.toml ./
 COPY src ./src
 RUN bun install --frozen-lockfile
 RUN bun build src/index.ts --compile --target=bun-linux-x64 --outfile /app/whatsapp-bot

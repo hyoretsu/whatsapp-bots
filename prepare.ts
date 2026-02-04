@@ -1,9 +1,25 @@
-const prepare = async () => {
-	const { $ } = await import("bun");
+import { $ } from "bun";
 
-	try {
-		await Promise.all([$`git config --local core.hooksPath .githooks`.quiet()]);
-	} catch {}
+const sequentially = async <T>(tasks: Promise<T>[]): Promise<T[]> => {
+	const results: T[] = [];
+
+	for (const task of tasks) {
+		results.push(await task);
+	}
+
+	return results;
+};
+
+const prepare = async () => {
+	await Promise.all([
+		sequentially([
+			$`git config --local core.hooksPath .githooks`.quiet(),
+			$`git config --local core.autocrlf false`.quiet(),
+			$`git config --local core.ignorecase false`.quiet(),
+			$`git config --local core.longpaths true`.quiet(),
+			$`git config --local push.autoSetupRemote true`.quiet(),
+		]),
+	]);
 };
 
 prepare();
