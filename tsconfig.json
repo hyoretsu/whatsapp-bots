@@ -1,0 +1,29 @@
+// biome-ignore-all assist/source/useSortedKeys: order matters here
+{
+	"compilerOptions": {
+		"paths": {
+			"~/*": ["./src/*"]
+		}
+	},
+	"exclude": [
+		"build",
+		"dist",
+		"node_modules",
+		"tmp",
+		"**/*.spec.ts",
+		"**/*.test.ts",
+		"**/*.tmp.ts"
+	],
+	"extends": ["@hyoretsu/configs/ts"],
+	"include": [
+		"./*.cjs",
+		"./*.js",
+		"./*.mjs",
+		"./*.ts",
+		"scripts/*.ts",
+		"src/**/*.ts",
+		"src/**/*.tsx",
+		// Next.js
+		".next/types/**/*.ts"
+	]
+}

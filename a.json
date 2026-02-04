@@ -1,0 +1,548 @@
+{
+	"hostname": "HyoWin",
+	"level": 30,
+	"msg": [
+		{
+			"id": "120363416772890663@g.us",
+			"isCommunity": true,
+			"isCommunityAnnounce": false,
+			"subject": "Gamers of UFPB (GoU)"
+		},
+		{
+			"id": "120363302540386859@g.us",
+			"isCommunity": true,
+			"isCommunityAnnounce": false,
+			"subject": "CI [Reserva]"
+		},
+		{
+			"id": "120363226352119565@g.us",
+			"isCommunity": true,
+			"isCommunityAnnounce": false,
+			"subject": "CRUDPB"
+		},
+		{
+			"id": "120363165037738562@g.us",
+			"isCommunity": true,
+			"isCommunityAnnounce": false,
+			"subject": "Reflexões Matinais  #26"
+		},
+		{
+			"id": "120363028396544636@g.us",
+			"isCommunity": true,
+			"isCommunityAnnounce": false,
+			"subject": "Centro de Informática - UFPB"
+		},
+		{
+			"id": "120363410896090107@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": true,
+			"subject": "Vagas Jampa"
+		},
+		{
+			"id": "120363423308480033@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Vagas Jampa #1"
+		},
+		{
+			"id": "558396133794-1455564552@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Comedor de Cu"
+		},
+		{
+			"id": "120363160917788238@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "DEBATE"
+		},
+		{
+			"id": "120363325143786853@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Enki"
+		},
+		{
+			"id": "120363041535251972@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Backlog Psi"
+		},
+		{
+			"id": "120363425008046484@g.us",
+			"isCommunity": true,
+			"isCommunityAnnounce": false,
+			"subject": "Vagas Jampa"
+		},
+		{
+			"id": "120363028765203789@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Backup de fig"
+		},
+		{
+			"id": "120363299259270482@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Backup figurinhas"
+		},
+		{
+			"id": "120363040993765335@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "[Aran paciente] Aleatório"
+		},
+		{
+			"id": "120363418011272401@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "gastar uns dinheirin"
+		},
+		{
+			"id": "120363028277092223@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Site PET Comp."
+		},
+		{
+			"id": "120363042998566938@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "[Aran paciente] Relatos"
+		},
+		{
+			"id": "120363043779008039@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Xaropinho"
+		},
+		{
+			"id": "120363344003276007@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Kurebo"
+		},
+		{
+			"id": "120363044194794510@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "❓"
+		},
+		{
+			"id": "120363241072252724@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "zaimu 🟡 by MIDAS"
+		},
+		{
+			"id": "120363135939785723@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "AP 🗣️ AAAAAAAAAA"
+		},
+		{
+			"id": "120363234970130400@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Internacionalização"
+		},
+		{
+			"id": "120363355967343243@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Proj. Segurança Computacional "
+		},
+		{
+			"id": "120363317296230815@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Monitores e Tutores"
+		},
+		{
+			"id": "120363303370964469@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Projeto PAM - Sono x Demência "
+		},
+		{
+			"id": "120363392757369481@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "UCE | Projeto"
+		},
+		{
+			"id": "120363419806186880@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "BK Daily"
+		},
+		{
+			"id": "120363042591640218@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "OurCode 🐙"
+		},
+		{
+			"id": "120363420727251144@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "BK DASH BUG MORESCO"
+		},
+		{
+			"id": "120363413728751578@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "help landing page comunidade"
+		},
+		{
+			"id": "120363420515897908@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Site do PET"
+		},
+		{
+			"id": "120363304087308158@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Enapet 2024"
+		},
+		{
+			"id": "120363381731979529@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "PET - Aplicações"
+		},
+		{
+			"id": "120363135386429317@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Escrita ENAPET 2023"
+		},
+		{
+			"id": "558399333145-1549761166@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Family"
+		},
+		{
+			"id": "120363236267562305@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Xurras"
+		},
+		{
+			"id": "120363320646138931@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Enapet resumo expandido "
+		},
+		{
+			"id": "120363149330657980@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "BK Company - DEV Desenvolvimento"
+		},
+		{
+			"id": "120363421969427195@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "VIP - Matemática Discreta (Kelly)"
+		},
+		{
+			"id": "558399001672-1596028655@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Grupo de Down offici AL"
+		},
+		{
+			"id": "120363420878855265@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Bugs BK Dash"
+		},
+		{
+			"id": "120363046213721379@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Macaquinhos Mercenários 🐒💰"
+		},
+		{
+			"id": "120363228786610037@g.us",
+			"isCommunity": true,
+			"isCommunityAnnounce": false,
+			"subject": "🔹PET | Computação "
+		},
+		{
+			"id": "120363398909203819@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Casamento de Breno 👩🏻‍❤️‍💋‍👨🏻"
+		},
+		{
+			"id": "120363145805954656@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "BK Reviews Suporte"
+		},
+		{
+			"id": "120363370823099392@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "M. Discreta - Kelly - 8h-10h"
+		},
+		{
+			"id": "120363347610979507@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "She ra"
+		},
+		{
+			"id": "120363336891990322@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "PET - Primeiros passos"
+		},
+		{
+			"id": "120363344713002801@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "ESD - Raoni | CI 311"
+		},
+		{
+			"id": "120363140792302110@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "fila Paradigmas"
+		},
+		{
+			"id": "120363272346347645@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "União CI - Organizações"
+		},
+		{
+			"id": "120363242722746201@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": true,
+			"subject": "🔹PET | Computação "
+		},
+		{
+			"id": "558396563145-1487349884@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "PET Computação"
+		},
+		{
+			"id": "120363167289495234@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "SESSÃO DE TRABALHO ENEPET  - Alunos"
+		},
+		{
+			"id": "120363161328276842@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Computadores e Sociedade 30h"
+		},
+		{
+			"id": "120363296161611425@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Monitoria CN - 2024.1"
+		},
+		{
+			"id": "120363159786587362@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Calc. Numérico - Gustavo"
+		},
+		{
+			"id": "120363348408232664@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Alojamento Ceagri 1 GERAL"
+		},
+		{
+			"id": "120363423482094166@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "COLAÇÃO 11/11"
+		},
+		{
+			"id": "120363188372412895@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Inovação CI - Notícias e Oportunidades"
+		},
+		{
+			"id": "120363422478783503@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "CONCLUINTES CI 2025.1"
+		},
+		{
+			"id": "120363141788762241@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "🤝 Clube do Valor #1"
+		},
+		{
+			"id": "120363185676350181@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Cs2 - UFPB"
+		},
+		{
+			"id": "120363420588466712@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Clube do Valor"
+		},
+		{
+			"id": "120363038553905809@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Rifa da Benihime #96 • R$4,70 cada número"
+		},
+		{
+			"id": "120363098521582603@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Growth 💉"
+		},
+		{
+			"id": "120363044238026507@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "PPGI - CI - UFPB M&D"
+		},
+		{
+			"id": "120363404197035816@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "paraibajs"
+		},
+		{
+			"id": "120363268576930422@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "📩 LERUTHIANS! ✨"
+		},
+		{
+			"id": "120363021787203656@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Ciência da Computação"
+		},
+		{
+			"id": "120363308997703092@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "CI - Networking | Renda Extra🤝"
+		},
+		{
+			"id": "120363024629040458@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "dev-internacional (trabalhando para o exterior)"
+		},
+		{
+			"id": "120363230662761272@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "#geral"
+		},
+		{
+			"id": "120363213722619828@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "#mercado(compra-venda)"
+		},
+		{
+			"id": "120363317745848232@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "🫂 Vagas Tech | CI"
+		},
+		{
+			"id": "120363284577714662@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": true,
+			"subject": "CI [Reserva]"
+		},
+		{
+			"id": "120363402417833391@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "StackOverflow CI¹"
+		},
+		{
+			"id": "120363021849275417@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "YAO LANCHES"
+		},
+		{
+			"id": "120363044440056755@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Feirinha CI + CTDR 🛒"
+		},
+		{
+			"id": "558387542308-1394649971@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "StackOverflow CI | ⭐️ 2014 - ✝️ 2025"
+		},
+		{
+			"id": "120363040871969518@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "República do Intercu - CI/CTDR"
+		},
+		{
+			"id": "558388944545-1561767907@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "VAGAS DE EMPREGOS JP/PB"
+		},
+		{
+			"id": "120363229625761604@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "#vagas (grupo 1)"
+		},
+		{
+			"id": "120363197422907761@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": false,
+			"subject": "Feira do Rolo - UFPB."
+		},
+		{
+			"id": "120363163300891225@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": true,
+			"subject": "Reflexões Matinais  #26"
+		},
+		{
+			"id": "120363399070630147@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": true,
+			"subject": "Gamers of UFPB (GoU)"
+		},
+		{
+			"id": "120363029692442371@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": true,
+			"subject": "Centro de Informática - UFPB"
+		},
+		{
+			"id": "120363210400800568@g.us",
+			"isCommunity": false,
+			"isCommunityAnnounce": true,
+			"subject": "CRUDPB"
+		}
+	],
+	"pid": 73807,
+	"time": 1770241256174
+}

@@ -1,0 +1,43 @@
+!.gitkeep
+tmp/
+.cache
+*.log
+.expo
+public/images
+!public/images/opengraph.jpg
+certificates
+
+# Artifacts
+build/
+dist/
+out/
+
+# Dependencies
+node_modules/
+.pnp/
+.pnpm-store
+.pnp.js
+
+# Env files
+.env
+.env*.local
+
+# IDEs
+.idea
+.vscode
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# Vendor
+.next
+.shopify
+.vercel
+next-env.d.ts
+
+# Test files
+coverage/
+
+# TypeScript
+*.tsbuildinfo
