@@ -22,7 +22,7 @@ let channelId: string | undefined;
 const groups = process.env.GROUPS!.split(",");
 const groupIds = new Set<string>();
 
-const logger = pino({ level: process.env.LOG_LEVEL ?? "info" });
+const logger = pino();
 
 const start = async (): Promise<void> => {
 	const [{ version }, { state, saveCreds }] = await Promise.all([

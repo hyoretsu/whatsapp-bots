@@ -20,7 +20,7 @@
 		"es-toolkit": "^1.44.0",
 		"jimp": "^1.6.0",
 		"link-preview-js": "^4.0.0",
-		"pg": "^8.12.0",
+		"pg": "^8.18.0",
 		"pino": "^10.3.0",
 		"qrcode-terminal": "^0.12.0",
 		"sharp": "^0.34.5"
