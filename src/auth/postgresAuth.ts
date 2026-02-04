@@ -11,21 +11,6 @@ import { Pool } from "pg";
 const toDb = (data: unknown): string => JSON.stringify(data, BufferJSON.replacer);
 const fromDb = <T>(data: T): T => JSON.parse(JSON.stringify(data), BufferJSON.reviver);
 
-const defaultTableName = "public.baileys_auth";
-
-const sanitizeIdentifier = (value: string): string => {
-	if (!/^[a-zA-Z_][a-zA-Z0-9_]*$/.test(value)) {
-		throw new Error(`Invalid identifier: ${value}`);
-	}
-	return `"${value}"`;
-};
-
-const resolveTableName = (): string => {
-	const tableName = process.env.AUTH_TABLE ?? defaultTableName;
-	const [schema, table] = tableName.includes(".") ? tableName.split(".") : ["public", tableName];
-	return `${sanitizeIdentifier(schema!)}.${sanitizeIdentifier(table!)}`;
-};
-
 const ensureSchema = async (pool: Pool, tableName: string): Promise<void> => {
 	await pool.query(`CREATE TABLE IF NOT EXISTS ${tableName} (key TEXT PRIMARY KEY, value JSONB NOT NULL)`);
 };
@@ -36,13 +21,13 @@ const getSslConfig = (databaseUrl: string): { rejectUnauthorized: boolean } | un
 	return sslEnabled ? { rejectUnauthorized: false } : undefined;
 };
 
+const tableName = "public.baileys_auth";
+
 export const usePostgresAuthState = async (databaseUrl: string) => {
 	const pool = new Pool({
 		connectionString: databaseUrl,
 		ssl: getSslConfig(databaseUrl),
 	});
-
-	const tableName = resolveTableName();
 
 	await ensureSchema(pool, tableName);
 
