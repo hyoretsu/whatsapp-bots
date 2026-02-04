@@ -11,15 +11,17 @@ const sequentially = async <T>(tasks: Promise<T>[]): Promise<T[]> => {
 };
 
 const prepare = async () => {
-	await Promise.all([
-		sequentially([
-			$`git config --local core.hooksPath .githooks`.quiet(),
-			$`git config --local core.autocrlf false`.quiet(),
-			$`git config --local core.ignorecase false`.quiet(),
-			$`git config --local core.longpaths true`.quiet(),
-			$`git config --local push.autoSetupRemote true`.quiet(),
-		]),
-	]);
+	try {
+		await Promise.all([
+			sequentially([
+				$`git config --local core.hooksPath .githooks`.quiet(),
+				$`git config --local core.autocrlf false`.quiet(),
+				$`git config --local core.ignorecase false`.quiet(),
+				$`git config --local core.longpaths true`.quiet(),
+				$`git config --local push.autoSetupRemote true`.quiet(),
+			]),
+		]);
+	} catch {}
 };
 
 prepare();

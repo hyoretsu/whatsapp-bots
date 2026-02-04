@@ -12,7 +12,7 @@
 		"format:eslint": "eslint --quiet --fix",
 		"format:extension": "bun format:biome ./extension & bun format:eslint ./extension",
 		"format:frontend": "bun format:biome ./frontend & bun format:eslint ./frontend",
-		"prepare": "bun run ./prepare.ts",
+		"prepare": "bun ./prepare.ts || true",
 		"start": "./dist/whatsapp-bot"
 	},
 	"dependencies": {
